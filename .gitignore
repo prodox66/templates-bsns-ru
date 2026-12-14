@@ -6,3 +6,6 @@
 .env*
 .vscode/
 .gigacode_vsc/
+
+# Keep Codex documentation and local instructions outside deployment.
+*.[mM][dD]
